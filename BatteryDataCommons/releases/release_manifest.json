@@ -1,16 +1,16 @@
 {
-  "version": "v16.11.2026",
-  "released_at_utc": "2026-11-16T00:15:33+00:00",
-  "released_at_london": "2026-11-16T00:15:33+00:00",
+  "version": "v02.12.2026",
+  "released_at_utc": "2026-12-02T18:15:45+00:00",
+  "released_at_london": "2026-12-02T18:15:45+00:00",
   "timezone": "Europe/London",
-  "release_date": "2026-11-16",
+  "release_date": "2026-12-02",
   "source_repository": "BatteryCommons/BatteryDataCommons",
-  "source_commit": "10a7f755716673e2cf266af7513117b411e38a1f",
-  "content_sha256": "b7e80e119fb87a21a2853c4242ac78e6fd0af984b6eede3894e43f23df984f73",
-  "dataset_count": 394,
+  "source_commit": "6ba2f0daa5be4e624c2ba4b2cf4de43055216683",
+  "content_sha256": "691402b6d9a1123d1d532d9fd8b2e14234ddeb4f052f2b07a69bfb38e491f3ba",
+  "dataset_count": 397,
   "tool_count": 63,
-  "excel_filename": "BatteryDataCommons_v16.11.2026.xlsx",
-  "excel_url": "releases/BatteryDataCommons_v16.11.2026.xlsx",
+  "excel_filename": "BatteryDataCommons_v02.12.2026.xlsx",
+  "excel_url": "releases/BatteryDataCommons_v02.12.2026.xlsx",
   "sheets": [
     "README",
     "All_Datasets",
@@ -21,38 +21,38 @@
     "Safety",
     "Tools"
   ],
-  "json_archive_url": "releases/BatteryDataCommons_v16.11.2026_json.zip",
+  "json_archive_url": "releases/BatteryDataCommons_v02.12.2026_json.zip",
   "assets": {
-    "BatteryDataCommons_v16.11.2026.xlsx": {
-      "sha256": "4307267bbfa098d849d8576cd601644d1ff63d6e071cf7d0eafcdf2db2e32e33",
-      "bytes": 1234887
+    "BatteryDataCommons_v02.12.2026.xlsx": {
+      "sha256": "a64424cb84a20722dcadfe4c85b1102988781977ae820efd60b11dac60558a51",
+      "bytes": 1246244
     },
-    "BatteryDataCommons_v16.11.2026_json.zip": {
-      "sha256": "a0f8b8b8cf3fbc55085acd25379522f24fa0aa423faceb4ed8b3517d74e074c2",
-      "bytes": 741805
+    "BatteryDataCommons_v02.12.2026_json.zip": {
+      "sha256": "2fac87cad1ed3abc140a4a8d8423ed81ab974e39b54cc749bd800b5274c63420",
+      "bytes": 747817
     },
     "CHANGELOG.md": {
-      "sha256": "b24d42020d2f7e889a459679f36842e4de7212ae2cd4315bfe07a22fbeb3b262",
+      "sha256": "a3a43c911a32bd96dc60a250b4334af7f3bf663ed110c905941ce0ab92c82a4c",
       "bytes": 353
     },
     "catalog.ttl": {
-      "sha256": "33580faaa23772d2be30cb11d558242d67de5f49293826e1ce96ebbd7c111121",
-      "bytes": 1589241
+      "sha256": "f734e36707f154cffe6584a72851aa08efce3965c797557fe27eba8d3ca71ded",
+      "bytes": 2422276
     },
     "datasets.jsonl": {
-      "sha256": "f3fad62eedb296d837ef69a4c6761a6defb305205d33dd2a9411dad8d50d9e2d",
-      "bytes": 1530599
+      "sha256": "ddd88608f38c801d016bd2d1bfa69f07aaf4405a8a8a07f56130676f145dc62e",
+      "bytes": 1543223
     },
     "replaced_by.json": {
       "sha256": "d4fb78682aeebc25e05d9cb29a4f1b0e5b0d72a76a062255f6ac6c456514633e",
       "bytes": 213
     },
     "search_index.json": {
-      "sha256": "3d47f023168112afc6e49e8525be0cce6cacce9f0447d4bfd83a7aa507739d47",
-      "bytes": 297889
+      "sha256": "8e375a5cc1c87ad49e2441e5a79bb2e5745dc637a649c16ae59c0343793eef33",
+      "bytes": 371506
     },
     "site_stats.json": {
-      "sha256": "9b9560922bde1a1caa9167c41ffb3f16ddf3684eed2257202279bf40d8d96313",
+      "sha256": "e2aa905bb1d0432889303c6f2c716e1f079191660c188ee5b8cc6c81c44d3dc6",
       "bytes": 351
     },
     "tools.json": {

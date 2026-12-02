@@ -1,16 +1,16 @@
 {
-  "release_date": "2026-11-16",
-  "version": "v16.11.2026",
-  "released_at_london": "2026-11-16T00:15:33+00:00",
+  "release_date": "2026-12-02",
+  "version": "v02.12.2026",
+  "released_at_london": "2026-12-02T18:15:45+00:00",
   "timezone": "Europe/London",
-  "dataset_count": 394,
+  "dataset_count": 397,
   "tool_count": 63,
-  "active_record_count": 457,
+  "active_record_count": 460,
   "category_counts": {
-    "durability": 178,
+    "durability": 179,
     "field": 44,
-    "modelling": 73,
-    "performance": 184,
-    "safety": 31
+    "modelling": 74,
+    "performance": 185,
+    "safety": 32
   }
 }
