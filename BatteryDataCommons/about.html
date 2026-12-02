@@ -73,10 +73,7 @@
                 </a>
                 <a href="https://doi.org/10.5281/zenodo.22800961" target="_blank" rel="noopener"
                     class="icon-link" aria-label="Registry releases on Zenodo" title="Registry releases on Zenodo">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M5 5h14L5 19h14" />
-                    </svg>
+                    <span class="icon-mask icon-zenodo" aria-hidden="true"></span>
                 </a>
                 <button class="theme-toggle" onclick="BDCUI.toggleTheme()" aria-label="Toggle theme">
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -166,19 +163,23 @@
 
                     <h2 id="citation">How to Cite</h2>
                     <p>When citing the Battery Data Commons, please use:</p>
-                 <div class="card" style="background: var(--color-bg-secondary);">
-                        <code
-                            style="display: block; white-space: pre-wrap; font-size: var(--text-sm);">Hassini, M., Dechent, P., Luciani, S., Liu, S., Clark, S., Gasper, P., &amp; dos Reis, G. (2026). The Battery Data Commons registry [Article]. Joule <a
-                                href="https://doi.org/10.1016/j.joule.2026.102712" target="_blank"
-                                rel="noopener">https://doi.org/10.1016/j.joule.2026.102712</a></code>
-                    </div>
-
-                    
-                    <div class="card" style="background: var(--color-bg-secondary);">
-                        <code
-                            style="display: block; white-space: pre-wrap; font-size: var(--text-sm);">Hassini, M., Dechent, P., Luciani, S., Liu, S., Clark, S., Gasper, P., &amp; dos Reis, G. (2026). Battery Data Commons registry v13.09.2026 [Dataset]. Zenodo. <a
-                                href="https://doi.org/10.5281/zenodo.22800962" target="_blank"
-                                rel="noopener">https://doi.org/10.5281/zenodo.22800962</a></code>
+                    <div class="citation-list">
+                        <div class="citation">
+                            <span class="citation-label">Article</span>
+                            <p>Hassini, M., Dechent, P., Luciani, S., Liu, S., Clark, S., Gasper, P., &amp; dos Reis, G.
+                                (2026). The Battery Data Commons registry. <em>Joule</em>, <em>10</em>(11), 102712.
+                                <a href="https://doi.org/10.1016/j.joule.2026.102712" target="_blank"
+                                    rel="noopener">https://doi.org/10.1016/j.joule.2026.102712</a></p>
+                        </div>
+                        <div class="citation">
+                            <span class="citation-label">Registry data</span>
+                            <p>Hassini, M., Dechent, P., Luciani, S., Liu, S., Clark, S., Gasper, P., &amp; dos Reis, G.
+                                (2026). <em>Battery Data Commons registry</em> [Data set]. Zenodo.
+                                <a href="https://doi.org/10.5281/zenodo.22800961" target="_blank"
+                                    rel="noopener">https://doi.org/10.5281/zenodo.22800961</a></p>
+                            <p class="citation-note">This DOI always opens the latest release. To cite the release you
+                                used, take the DOI of that version from the Zenodo page.</p>
+                        </div>
                     </div>
 
 

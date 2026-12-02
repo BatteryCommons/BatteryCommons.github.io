@@ -75,6 +75,8 @@
 /* Icon paths live here so they resolve against this stylesheet, not the page. */
 .icon-mask { display: inline-block; flex-shrink: 0; background: var(--color-accent-gradient); -webkit-mask-position: center; mask-position: center; -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
 .icon-arrow { -webkit-mask-image: url('icons/arrow-up-right.svg'); mask-image: url('icons/arrow-up-right.svg'); }
+.icon-zenodo { -webkit-mask-image: url('icons/zenodo.png'); mask-image: url('icons/zenodo.png'); }
+.icon-link .icon-mask { width: 20px; height: 20px; background: var(--color-text-secondary); }
 .icon-performance { -webkit-mask-image: url('icons/waveform-thin.svg'); mask-image: url('icons/waveform-thin.svg'); }
 .icon-durability { -webkit-mask-image: url('icons/stack-thin.svg'); mask-image: url('icons/stack-thin.svg'); }
 .icon-modelling { -webkit-mask-image: url('icons/cube-thin.svg'); mask-image: url('icons/cube-thin.svg'); }
