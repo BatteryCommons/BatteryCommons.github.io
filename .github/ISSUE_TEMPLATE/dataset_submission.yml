@@ -1,5 +1,5 @@
 name: Dataset submission
-description: Submit a new registry entry for review by the Battery Data Commons curators.
+description: Submit a new battery registry entry for review by the Battery Data Commons curators.
 title: "[Submission] "
 body:
   - type: markdown
@@ -7,87 +7,291 @@ body:
       value: |
         Thanks for contributing to the Battery Data Commons.
 
-        Please complete the fields below so the curators have enough information to review the proposed entry.
+        Please complete all required metadata fields. If a value is unavailable, enter "Not reported". Add details about the dataset's tests and conditions wherever possible.
   - type: input
-    id: entry_title
+    id: title
     attributes:
       label: Registry entry title
-      description: Name of the dataset, record, or repository you want to add.
-      placeholder: Example Battery Dataset
+      description: The title that should appear in the registry.
+      placeholder: Lithium-ion Battery Aging Dataset
     validations:
       required: true
   - type: input
-    id: source_url
+    id: url
     attributes:
-      label: Source URL
-      description: Public landing page, repository URL, archive page, or other stable access link.
-      placeholder: https://example.org/dataset
+      label: Registry entry URL
+      description: Direct link to the source record or dataset.
+      placeholder: https://doi.org/10.5281/zenodo.22800961
     validations:
       required: true
   - type: input
-    id: doi
+    id: download_urls
     attributes:
-      label: DOI
-      description: DOI for the record, if one exists.
-      placeholder: 10.xxxx/xxxxx
+      label: Download URL
+      description: Direct link to download the dataset, or "Not reported" if unavailable.
+      placeholder: https://zenodo.org/records/1234567/files/dataset.zip
+    validations:
+      required: true
   - type: input
+    id: publication
+    attributes:
+      label: Related publication
+      description: DOI or URL of an associated publication, if available.
+      placeholder: https://doi.org/10.1016/j.joule.2026.102712
+  - type: dropdown
     id: category
     attributes:
       label: Category
-      description: Primary category or categories for the record.
-      placeholder: performance, durability, field, manufacturing, modeling
+      description: Primary data category.
+      options:
+        - Performance
+        - Durability
+        - Ageing
+        - Field
+        - Modelling
+        - Safety
+        - Manufacturing
     validations:
       required: true
   - type: input
-    id: chemistry
+    id: rated_capacity_Ah
     attributes:
-      label: Chemistry
-      description: Main chemistry or chemistries covered by the record.
-      placeholder: LFP, NMC, graphite
+      label: Rated capacity (Ah)
+      description: Rated capacity of the cells, modules, or packs.
+      placeholder: "2.5"
     validations:
       required: true
   - type: input
+    id: electrodes_positive
+    attributes:
+      label: Positive electrode
+      description: Positive electrode chemistry, e.g. NMC, LFP, or NCA.
+      placeholder: NMC622
+    validations:
+      required: true
+  - type: input
+    id: electrodes_negative
+    attributes:
+      label: Negative electrode
+      description: Negative electrode chemistry, e.g. graphite or graphite-silicon.
+      placeholder: Graphite
+    validations:
+      required: true
+  - type: dropdown
     id: data_level
     attributes:
       label: Data level
-      description: Cell, module, pack, material, electrode, or other level.
-      placeholder: Cell
+      options:
+        - Cell
+        - Module
+        - Pack
+        - Mixed
     validations:
       required: true
   - type: input
-    id: file_format
+    id: specimens
     attributes:
-      label: File format
-      description: Main file format or formats in the record.
-      placeholder: CSV, JSON, MAT
-  - type: input
-    id: temperature_range
+      label: Number of specimens
+      description: Number of cells, modules, or packs in the dataset.
+      placeholder: "10"
+    validations:
+      required: true
+  - type: dropdown
+    id: access_type
     attributes:
-      label: Temperature range
-      description: Temperature range reported by the source, if available.
-      placeholder: 25 C, -20 to 60 C
+      label: Access type
+      options:
+        - Open Access
+        - Restricted (registration required)
+        - Upon Request
+    validations:
+      required: true
   - type: input
     id: license
     attributes:
-      label: License or access terms
-      description: License name, terms of use, or a link to access conditions.
-      placeholder: CC BY 4.0
+      label: License
+      description: License or access terms of the source data.
+      placeholder: https://creativecommons.org/licenses/by/4.0/
     validations:
       required: true
   - type: textarea
-    id: publications
+    id: measurements
     attributes:
-      label: Associated publications
-      description: List any relevant papers, preprints, reports, or citations.
-      placeholder: https://doi.org/...
-      render: markdown
+      label: Available measurements
+      description: Describe the data or tests included. Use this list as a guide.
+      placeholder: |
+        - [ ] Voltage
+        - [ ] Current
+        - [ ] Temperature
+        - [ ] Aging cycles
+        - [ ] DC pulses (resistance)
+        - [ ] EIS (impedance)
+        - [ ] Capacity
+        - [ ] Low-current test (<C/5)
+        - [ ] Other: describe
+    validations:
+      required: true
+  - type: input
+    id: resistance_test_temperature
+    attributes:
+      label: Resistance test temperatures
+      description: Temperatures at which DC current pulses were measured.
+      placeholder: "-5, 5, 15, 25, 35, 45"
+  - type: input
+    id: resistance_test_c_rate
+    attributes:
+      label: Resistance test current rates
+      description: Current rates used for DC current pulses.
+      placeholder: "C/4, C/2, 1C, 2C"
+  - type: input
+    id: resistance_test_pulse_duration
+    attributes:
+      label: Resistance test pulse duration
+      description: Duration of DC current pulses.
+      placeholder: "5 s"
+  - type: input
+    id: resistance_test_rest_duration
+    attributes:
+      label: Resistance test rest duration
+      description: Duration of rest between DC current pulses.
+      placeholder: "15 s"
+  - type: input
+    id: resistance_test_soc
+    attributes:
+      label: Resistance test state of charge
+      description: State of charge at which DC current pulses were performed (%).
+      placeholder: "0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100"
+  - type: input
+    id: eis_test_temperature
+    attributes:
+      label: EIS test temperatures
+      description: Temperatures at which impedance measurements were performed.
+      placeholder: "-5, 5, 15, 25, 35, 45"
+  - type: input
+    id: eis_test_soc
+    attributes:
+      label: EIS test state of charge
+      description: State of charge at which impedance measurements were performed (%).
+      placeholder: "0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100"
+  - type: input
+    id: capacity_test_temperature
+    attributes:
+      label: Capacity test temperature
+      description: Temperature at which the capacity test was performed.
+      placeholder: "25 °C"
+  - type: input
+    id: capacity_test_charge_conditions
+    attributes:
+      label: Capacity test charge conditions
+      description: Charge conditions, including current rate and profile.
+      placeholder: CC-CV (1C, C/20)
+  - type: input
+    id: capacity_test_discharge_conditions
+    attributes:
+      label: Capacity test discharge conditions
+      description: Discharge conditions, including current rate and profile.
+      placeholder: CC (1C)
+  - type: input
+    id: low_current_test_temperature
+    attributes:
+      label: Low-current test temperature
+      description: Temperature at which the low-current test was performed.
+      placeholder: "25 °C"
+  - type: input
+    id: low_current_test_charge_conditions
+    attributes:
+      label: Low-current test charge conditions
+      description: Charge conditions, including current rate and profile (below C/5).
+      placeholder: CC (C/20)
+  - type: input
+    id: low_current_test_discharge_conditions
+    attributes:
+      label: Low-current test discharge conditions
+      description: Discharge conditions, including current rate and profile (below C/5).
+      placeholder: CC (C/20)
+  - type: input
+    id: aging_timeframe
+    attributes:
+      label: Aging campaign duration
+      description: Total duration of the aging campaign in cycles and/or time.
+      placeholder: 750 cycles, 4 months
+  - type: input
+    id: aging_temperature
+    attributes:
+      label: Aging campaign temperatures
+      description: Temperatures used during the aging campaign (°C).
+      placeholder: "10, 25, 40"
+  - type: input
+    id: aging_usage_cycles
+    attributes:
+      label: Aging usage cycles
+      description: Aging cycles and current rates used.
+      placeholder: Constant current (1C discharge, C/3 charge)
+  - type: input
+    id: aging_soc_window
+    attributes:
+      label: Aging state-of-charge window
+      description: State-of-charge window used during aging (%).
+      placeholder: "0-100"
+  - type: dropdown
+    id: battery_cycler_manufacturer
+    attributes:
+      label: Battery cycler manufacturer
+      options:
+        - Arbin
+        - BaSyTec
+        - Biologic
+        - Bitrode
+        - Cadex
+        - Chroma
+        - Delta Electronika
+        - Digatron
+        - Eltra
+        - Gamry
+        - Hioki
+        - IVUM
+        - Keithley
+        - Landt
+        - Lanhe
+        - Maccor
+        - National Instruments
+        - PEC
+        - Scienlab
+        - Texas Instrument
+        - Zketech
+        - Made by the laboratory
+        - Other
+  - type: input
+    id: battery_cycler_model
+    attributes:
+      label: Battery cycler model
+      description: Name of the battery cycler model.
+      placeholder: BCS-815, VSP, FTV-505
+  - type: input
+    id: size
+    attributes:
+      label: Dataset size
+      description: Size of the full dataset.
+      placeholder: 25 Mb
+  - type: input
+    id: sampling
+    attributes:
+      label: Dataset sampling interval
+      description: Sampling interval of the dataset.
+      placeholder: 1 s
   - type: textarea
-    id: notes
+    id: description
     attributes:
-      label: Additional context
-      description: Anything else that would help the reviewers evaluate the submission.
-      placeholder: Include measurement types, repository notes, or anything unusual about access.
-      render: markdown
+      label: Description
+      description: Describe the registry entry, its significance, and the measurements it contains.
+      placeholder: This dataset contains cycling data from 10 NMC cells tested under various conditions.
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+      description: Any other relevant information.
   - type: checkboxes
     id: confirmation
     attributes:
