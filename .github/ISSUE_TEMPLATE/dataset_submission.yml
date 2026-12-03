@@ -1,97 +1,347 @@
-name: Dataset submission
-description: Submit a new registry entry for review by the Battery Data Commons curators.
-title: "[Submission] "
+name: "Registry Entry Submission"
+description: Submit a new battery registry entry to be included in Battery Data Commons
+title: "[Registry Entry] "
+labels: ["dataset-submission", "needs-review"]
+assignees: []
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for contributing to the Battery Data Commons.
+        ## Registry Entry Submission Form
+        Thank you for submitting a registry entry. Please fill in all metadata entries below. If a metadata is not available, indicate Not reported.
+        Community curators will review your submission and get back to you.
 
-        Please complete the fields below so the curators have enough information to review the proposed entry.
   - type: input
-    id: entry_title
+    id: title
     attributes:
-      label: Registry entry title
-      description: Name of the dataset, record, or repository you want to add.
-      placeholder: Example Battery Dataset
+      label: Registry Entry Title
+      description: The title that should appear in the registry
+      placeholder: e.g., "Lithium-ion Battery Aging Dataset from NASA"
     validations:
       required: true
+
   - type: input
-    id: source_url
+    id: url
     attributes:
-      label: Source URL
-      description: Public landing page, repository URL, archive page, or other stable access link.
-      placeholder: https://example.org/dataset
+      label: Registry Entry URL
+      description: Direct link to the source record or dataset (Zenodo, Figshare, data repository, etc.)
+      placeholder: https://doi.org/10.5281/zenodo.22800961
     validations:
       required: true
+
   - type: input
-    id: doi
+    id: download_urls
     attributes:
-      label: DOI
-      description: DOI for the record, if one exists.
-      placeholder: 10.xxxx/xxxxx
+      label: Download registry link
+      description: Direct link to download the source record or dataset
+      placeholder: https://zenodo.org/records/1234567/files/dataset.zip?download=1
+    validations:
+      required: true
+
   - type: input
+    id: publication
+    attributes:
+      label: Related Publication
+      description: DOI or URL of the associated publication (if any)
+      placeholder: https://doi.org/10.1016/j.joule.2026.102712
+
+  - type: dropdown
     id: category
     attributes:
       label: Category
-      description: Primary category or categories for the record.
-      placeholder: performance, durability, field, manufacturing, modeling
+      description: Primary data category
+      options:
+        - Performance
+        - Ageing
+        - Field
+        - Modelling
+        - Safety
+        - Not reported
     validations:
       required: true
+
   - type: input
-    id: chemistry
+    id: rated_capacity_Ah
     attributes:
-      label: Chemistry
-      description: Main chemistry or chemistries covered by the record.
-      placeholder: LFP, NMC, graphite
+      label: Rated capacity (Ah)
+      description: Rated capacity (Ah)
+      placeholder: "2.5"
     validations:
       required: true
+
   - type: input
+    id: electrodes_positive
+    attributes:
+      label: Positive electrode
+      description: e.g., NMC, LFP, NCA, etc.
+      placeholder: NMC622
+    validations:
+      required: true
+
+  - type: input
+    id: electrodes_negative
+    attributes:
+      label: Negative electrode
+      description: "e.g., graphite, graphite+silicon"
+      placeholder: "Graphite"
+    validations:
+      required: true
+
+  - type: dropdown
     id: data_level
     attributes:
-      label: Data level
-      description: Cell, module, pack, material, electrode, or other level.
-      placeholder: Cell
+      label: Data Level
+      options:
+        - Cell
+        - Module
+        - Pack
+        - Mixed
     validations:
       required: true
+
   - type: input
-    id: file_format
+    id: specimens
     attributes:
-      label: File format
-      description: Main file format or formats in the record.
-      placeholder: CSV, JSON, MAT
-  - type: input
-    id: temperature_range
+      label: Number of Specimens
+      description: How many cells/modules/packs in the dataset?
+      placeholder: "10"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: access_type
     attributes:
-      label: Temperature range
-      description: Temperature range reported by the source, if available.
-      placeholder: 25 C, -20 to 60 C
+      label: Access Type
+      options:
+        - Open Access
+        - Restricted (registration required)
+        - Upon Request
+    validations:
+      required: true
+
   - type: input
     id: license
     attributes:
-      label: License or access terms
-      description: License name, terms of use, or a link to access conditions.
-      placeholder: CC BY 4.0
+      label: License
+      description: License of the source data
+      placeholder: https://creativecommons.org/licenses/by/4.0/
     validations:
       required: true
+
   - type: textarea
-    id: publications
+    id: measurements
     attributes:
-      label: Associated publications
-      description: List any relevant papers, preprints, reports, or citations.
-      placeholder: https://doi.org/...
-      render: markdown
-  - type: textarea
-    id: notes
+      label: Available Measurements
+      description: List all measurements included, or enter Not reported if unknown.
+      placeholder: "Voltage, current, temperature, aging cycles, DC pulses, EIS, capacity, low-current tests, other measurements"
+    validations:
+      required: true
+
+  - type: input
+    id: resistance_test_temperature
     attributes:
-      label: Additional context
-      description: Anything else that would help the reviewers evaluate the submission.
-      placeholder: Include measurement types, repository notes, or anything unusual about access.
-      render: markdown
-  - type: checkboxes
-    id: confirmation
+      label: Temperature of DC current pulses in the resistance test
+      description: Temperature of DC current pulses in the resistance test
+      placeholder: "-5, 5, 15, 25, 35, 45"
+
+  - type: input
+    id: resistance_test_c_rate
     attributes:
-      label: Submission checklist
+      label: Current rate of DC current pulses in the resistance test
+      description: Current rate of DC current pulses in the resistance test
+      placeholder: "C/4, C/2, 3C/4, 1C, 5C/4, 1.5C, 7C/4, 2C, 9C/4, 2.5C, 11C/4, 3C"
+
+  - type: input
+    id: resistance_test_pulse_duration
+    attributes:
+      label: Duration of DC current pulses in the resistance test
+      description: Duration of DC current pulses in the resistance test
+      placeholder: "5 s"
+
+  - type: input
+    id: resistance_test_rest_duration
+    attributes:
+      label: Duration of rest between DC current pulses in the resistance test
+      description: Duration of rest between DC current pulses in the resistance test
+      placeholder: "15 s"
+
+  - type: input
+    id: resistance_test_soc
+    attributes:
+      label: State of charge at which DC current pulses were done in the resistance test
+      description: State of charge at which DC current pulses were done in the resistance test (in %)
+      placeholder: "0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100"
+
+  - type: input
+    id: eis_test_temperature
+    attributes:
+      label: Temperature of EIS in the impedance test
+      description: Temperature of EIS in the impedance test
+      placeholder: "-5, 5, 15, 25, 35, 45"
+
+  - type: input
+    id: eis_test_soc
+    attributes:
+      label: State of charge at which EIS were done in the impedance test
+      description: State of charge at which EIS were done in the impedance test (in %)
+      placeholder: "0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100"
+
+  - type: input
+    id: capacity_test_temperature
+    attributes:
+      label: Temperature of the capacity test
+      description: Temperature of the capacity test
+      placeholder: "-5, 5, 15, 25, 35, 45"
+
+  - type: input
+    id: capacity_test_charge_conditions
+    attributes:
+      label: Charge conditions of the capacity test
+      description: Charge conditions of the capacity test (current rate and profile)
+      placeholder: "CC-CV (1C, C/20)"
+
+  - type: input
+    id: capacity_test_discharge_conditions
+    attributes:
+      label: Discharge conditions of the capacity test
+      description: Discharge conditions of the capacity test (current rate and profile)
+      placeholder: "CC (1C)"
+
+  - type: input
+    id: low_current_test_temperature
+    attributes:
+      label: Temperature of the low-current test
+      description: Temperature of the low-current test
+      placeholder: "-5, 5, 15, 25, 35, 45"
+
+  - type: input
+    id: low_current_test_charge_conditions
+    attributes:
+      label: Charge conditions of the low-current test (c-rate should be below C/5)
+      description: Charge conditions of the low-current test (current rate and profile)
+      placeholder: "CC (C/20)"
+
+  - type: input
+    id: low_current_test_discharge_conditions
+    attributes:
+      label: Discharge conditions of the low-current test (c-rate should be below C/5)
+      description: Discharge conditions of the low-current test (current rate and profile)
+      placeholder: "CC (C/20)"
+
+  - type: input
+    id: aging_timeframe
+    attributes:
+      label: Aging campaign total duration
+      description: Aging campaign total duration (in cycles and/or months)
+      placeholder: "750 cycles, 4 months"
+
+  - type: input
+    id: aging_temperature
+    attributes:
+      label: Aging campaign temperatures
+      description: Aging campaign temperatures (in °C)
+      placeholder: "10, 25, 40"
+
+  - type: input
+    id: aging_usage_cycles
+    attributes:
+      label: Aging usage cycles
+      description: Aging usage cycles with current rate
+      placeholder: "e.g. Constant Current (1C in discharge, C/3 in charge), Driving cycle, Constant Current - Constant Voltage"
+
+  - type: input
+    id: aging_soc_window
+    attributes:
+      label: Aging State of Charge Window
+      description: Ageing state-of-charge window (in %)
+      placeholder: "0-100"
+
+  - type: dropdown
+    id: battery_cycler_manufacturer
+    attributes:
+      label: Battery Cycler Manufacturer
       options:
-        - label: I confirm this record is publicly accessible and contains battery-related measurements or metadata appropriate for the registry.
-          required: true
+        - Arbin
+        - BaSyTec
+        - Biologic
+        - Bitrode
+        - Cadex
+        - Chroma
+        - Delta Electronika
+        - Digatron
+        - Eltra
+        - Gamry
+        - Hioki
+        - IVUM
+        - Keithley
+        - Landt
+        - Lanhe
+        - Maccor
+        - National Instruments
+        - PEC
+        - Scienlab
+        - Texas Instrument
+        - Zketech
+        - Made by the laboratory
+        - Other
+
+  - type: textarea
+    id: battery_cycler_model
+    attributes:
+      label: Battery cycler model
+      description: Name of the battery cycler model
+      placeholder: "e.g. BCS-815, VSP, FTV-505..."
+
+  - type: textarea
+    id: size
+    attributes:
+      label: Size of dataset
+      description: Size of the full dataset (in Tb, Gb, Mb or Kb)
+      placeholder: "25 Mb"
+
+  - type: textarea
+    id: sampling
+    attributes:
+      label: Sampling of dataset
+      description: Sampling of the dataset (in s, ms or h)
+      placeholder: "1 s"
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Brief description of the registry entry and its significance
+      placeholder: "This dataset contains cycling data from 10 NMC cells tested under various conditions..."
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Information
+      description: Any other relevant information
+
+  - type: markdown
+    attributes:
+      value: |
+        ## Contributors Page (Optional)
+        If this registry entry is accepted and you would like to be acknowledged on the Contributors page, add your display details below.
+
+  - type: input
+    id: contributor_name
+    attributes:
+      label: Contributor Name
+      description: Name to display on the Contributors page
+      placeholder: Jane Doe
+
+  - type: input
+    id: contributor_institution
+    attributes:
+      label: Contributor Institution
+      description: Institution to display on the Contributors page
+      placeholder: University of Example
+
+  - type: checkboxes
+    id: contributor_listing
+    attributes:
+      label: Contributors Page Consent
+      options:
+        - label: If this submission is accepted, you may list me on the Contributors page.
