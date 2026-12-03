@@ -132,17 +132,8 @@ body:
     id: measurements
     attributes:
       label: Available Measurements
-      description: What data or test are included? (check all that apply)
-      placeholder: |
-        - [ ] Voltage
-        - [ ] Current
-        - [ ] Temperature
-        - [ ] Aging cycles
-        - [ ] DC pulses (Resistance)
-        - [ ] EIS (Impedance)
-        - [ ] Capacity
-        - [ ] Low-current test (<C/5)
-        - [ ] Other: describe
+      description: List all measurements included, or enter Not reported if unknown.
+      placeholder: "Voltage, current, temperature, aging cycles, DC pulses, EIS, capacity, low-current tests, other measurements"
     validations:
       required: true
 
