@@ -1,18 +1,18 @@
 {
-  "total": 397,
+  "total": 401,
   "categories": {
     "20,000 EIS spectra": 1,
-    "BatteryCell": 286,
+    "BatteryCell": 290,
     "CoinCase": 13,
     "LithiumCobaltOxide": 22,
-    "durability": 179,
-    "performance": 185,
+    "durability": 180,
+    "performance": 187,
     "PrismaticCase": 15,
     "cells for portable electronic": 1,
     "CALCE CX2 cell lot": 1,
     "16 PL cells across 8 partial-SOC test groups": 1,
-    "PouchCase": 49,
-    "R18650": 91,
+    "PouchCase": 50,
+    "R18650": 92,
     "LithiumNickelManganeseCobaltOxide": 70,
     "LithiumIronPhosphate": 37,
     "R26650": 8,
@@ -20,7 +20,7 @@
     "R40138": 1,
     "retired cell": 3,
     "Unknown": 36,
-    "LithiumNickelCobaltAluminiumOxide": 24,
+    "LithiumNickelCobaltAluminiumOxide": 25,
     "modelling": 74,
     "R21700": 41,
     "BatteryCell + BatteryPack": 3,
@@ -76,6 +76,8 @@
     "R32700": 1,
     "LithiumNickelManganeseCobaltOxide, LithiumNickelCobaltAluminiumOxide, Unknown, Unknown, LithiumNickelCobaltAluminiumOxide, LithiumNickelCobaltAluminiumOxide": 1,
     "R18650, R21700, R18650": 1,
+    "LithiumNickelManganeseCobaltOxide (NCM-LPSCl composite)": 1,
+    "Pressed solid-state test cell (50 MPa)": 1,
     "NMC523": 1,
     "Intrinsic cell-to-cell degradation variability during 1,000-cycle aging": 1,
     "NMC+LCO": 1,
@@ -102,7 +104,7 @@
     "BatteryModule": 16,
     "End-of-life prediction from 400–760 days of off-grid solar field operation": 1,
     "Lead Acid": 1,
-    "field": 44,
+    "field": 45,
     "Variety of cyclers": 1,
     "Use different dataset, share code": 1,
     "NFM": 1,
@@ -118,7 +120,7 @@
     "Four independently tested 1S4P assemblies using four 18650 cell models, each cycled for 1,223–1,943 cycles": 1,
     "NCA (Joy NCR18650A300A); Unknown for other variants": 1,
     "High- and low-temperature calendar and cycle accelerated aging": 1,
-    "BatteryPack": 34,
+    "BatteryPack": 35,
     "Comparison of DC fast charging and AC fast charging under drive-cycle discharge": 1,
     "LMO": 1,
     "NMC532": 2,
@@ -137,11 +139,11 @@
     "Lead-acid, Lead-acid Gel, LMO, LFP, LTO": 1,
     "LMO, NMC, LFP": 1,
     "LithiumManganeseOxide, LithiumNickelOxide": 1,
-    "PouchCell": 9,
+    "PouchCell": 10,
     "Second-life Nissan Leaf battery microgrid": 1,
     "LFP, NMC, LMO, LCO, LP": 1,
     "NiMH": 1,
-    "NMC": 10,
+    "NMC": 11,
     "Real-world operation of seven battery-electric vehicles": 1,
     "Real-time EV charging measurements with thermal-risk probabilities and event classifications": 1,
     "Lead-acid": 1,
@@ -164,7 +166,7 @@
     "LFP": 16,
     "NCA": 4,
     "Thermal-runaway and fire propagation in 6×6 and 10×10 battery assemblies": 1,
-    "safety": 32,
+    "safety": 33,
     "BatteryCell, BatterySystem": 1,
     "One cell-level and three installation-level thermal-runaway tests": 1,
     "LithiumNickelManganeseCobaltOxide + LithiumIronPhosphate": 1,
@@ -307,13 +309,17 @@
     "Simulated immersion-cooled module of 36 cylindrical 21700 cells": 1,
     "Twelve retired CALB 72 Ah LiFePO4 prismatic cells": 1,
     "Simulated modules of 9 to 25 cylindrical NMC811 cells, 480 cases": 1,
-    "Twelve Samsung INR18650-20R cells under four fast-charge protocols": 1
+    "Twelve Samsung INR18650-20R cells under four fast-charge protocols": 1,
+    "Two PV-battery systems (81.92 and 122.88 kWh) under frequent grid outages": 1,
+    "Retired Panasonic NCR18650GA cells in three retirement scenarios": 1,
+    "Five 350 mAh single-cell LiPo drone batteries, new and used": 1,
+    "One 40 Ah MGL GL40 pouch cell, normal and induced anomalous conditions": 1
   },
   "chemistries": {
     "LithiumCobaltOxide": 22,
     "LithiumNickelManganeseCobaltOxide": 70,
     "LithiumIronPhosphate": 37,
-    "LithiumNickelCobaltAluminiumOxide": 24,
+    "LithiumNickelCobaltAluminiumOxide": 25,
     "LithiumNickelManganeseCobaltOxide 111": 1,
     "LithiumNickelManganeseCobaltOxide 622": 2,
     "LithiumNickelManganeseCobaltOxide 811": 3,
@@ -330,6 +336,7 @@
     "LithiumIronPhosphate, NCR": 1,
     "LithiumNickelManganeseCobaltOxide, LithiumNickelCobaltAluminiumOxide": 2,
     "LithiumNickelManganeseCobaltOxide, LithiumNickelCobaltAluminiumOxide, Unknown, Unknown, LithiumNickelCobaltAluminiumOxide, LithiumNickelCobaltAluminiumOxide": 1,
+    "LithiumNickelManganeseCobaltOxide (NCM-LPSCl composite)": 1,
     "NMC523": 1,
     "NMC+LCO": 1,
     "NMC811": 11,
@@ -355,7 +362,7 @@
     "LithiumManganeseOxide, LithiumNickelOxide": 1,
     "LFP, NMC, LMO, LCO, LP": 1,
     "NiMH": 1,
-    "NMC": 10,
+    "NMC": 11,
     "Lead-acid": 1,
     "ZAFB": 2,
     "LFP/LMO, NMC/LMO, NCM/NCA": 1,
@@ -382,8 +389,8 @@
   "formats": {
     "CoinCase": 13,
     "PrismaticCase": 15,
-    "PouchCase": 49,
-    "R18650": 91,
+    "PouchCase": 50,
+    "R18650": 92,
     "R26650": 8,
     "R32113": 2,
     "R40138": 1,
@@ -401,12 +408,13 @@
     "PouchCase, PouchCase, PrismaticCase, CylindricalCase": 1,
     "R32700": 1,
     "R18650, R21700, R18650": 1,
+    "Pressed solid-state test cell (50 MPa)": 1,
     "R18650, PrismaticCase": 1,
     "R18650, R26650": 2,
     "R26650, R18650, R21700": 1,
     "PouchCase, PrismaticCase": 2,
     "PrismaticCase, PouchCase": 1,
-    "PouchCell": 9,
+    "PouchCell": 10,
     "Pouch": 2,
     "18650": 3,
     "Coin": 1,
@@ -2042,13 +2050,16 @@
     {
       "id": "bdc_000108",
       "title": "Joint-Domain Impedance Spectroscopy Dataset for Solid-State Batteries",
-      "keywords": "bdc_000108 joint-domain impedance spectroscopy dataset for solid-state batteries performance joint-domain impedance spectroscopy for solid-state batteries: enabling accelerated characterization and data-driven insight. university of münster universität münster wwu münster",
+      "keywords": "bdc_000108 joint-domain impedance spectroscopy dataset for solid-state batteries pressed solid-state test cell (50 mpa) lithiumnickelmanganesecobaltoxide (ncm-lpscl composite) indium-lithium alloy batterycell lithiumnickelmanganesecobaltoxide (ncm-lpscl composite) pressed solid-state test cell (50 mpa) performance joint-domain impedance spectroscopy for solid-state batteries: enabling accelerated characterization and data-driven insight. university of münster universität münster wwu münster",
       "categories": [
+        "BatteryCell",
+        "LithiumNickelManganeseCobaltOxide (NCM-LPSCl composite)",
+        "Pressed solid-state test cell (50 MPa)",
         "performance"
       ],
-      "positive_electrode": null,
-      "negative_electrode": null,
-      "case": null,
+      "positive_electrode": "LithiumNickelManganeseCobaltOxide (NCM-LPSCl composite)",
+      "negative_electrode": "Indium-lithium alloy",
+      "case": "Pressed solid-state test cell (50 MPa)",
       "manufacturer": null,
       "battery_model": null
     },
@@ -3444,7 +3455,7 @@
     {
       "id": "bdc_000210",
       "title": "Lithium Werks APR18650 LFP Cell Aging Dataset",
-      "keywords": "bdc_000210 lithium werks apr18650 lfp cell aging dataset lithium werks apr18650 r18650 lithiumironphosphate c batterycell lfp cell aging under varied conditioning temperature, charging current, and wltp discharge profiles lithiumironphosphate r18650 durability timeseriesdataset investigate how conditioning temperature, charging current, and wltp driving profiles influence the aging of lithium werks apr18650 lfp cells.",
+      "keywords": "bdc_000210 lithium werks apr18650 lfp cell aging dataset lithium werks apr18650 r18650 lithiumironphosphate c batterycell lfp cell aging under varied conditioning temperature, charging current, and wltp discharge profiles lithiumironphosphate r18650 durability timeseriesdataset investigate how conditioning temperature, charging current, and wltp driving profiles influence the aging of lithium werks apr18650 lfp cells. insa strasbourg institut national des sciences appliquées de strasbourg",
       "categories": [
         "BatteryCell",
         "LFP cell aging under varied conditioning temperature, charging current, and WLTP discharge profiles",
@@ -4918,7 +4929,7 @@
     {
       "id": "bdc_000322",
       "title": "Solid-State LFP Coin Cell Ultrasonic Degradation Dataset",
-      "keywords": "bdc_000322 solid-state lfp coin cell ultrasonic degradation dataset labmade labmade coincase lithiumironphosphate carbon batterycell coincase lithiumironphosphate ultrasonic detection of degradation of a solid-state batteries durability ultrasonic data it is about ultrasonic and electrochemical data for charge and discharge cycles of solid state lithium batteries.",
+      "keywords": "bdc_000322 solid-state lfp coin cell ultrasonic degradation dataset labmade labmade coincase lithiumironphosphate lithiummetal batterycell coincase lithiumironphosphate ultrasonic detection of degradation of a solid-state batteries durability ultrasonic data it is about ultrasonic and electrochemical data for charge and discharge cycles of solid state lithium batteries.",
       "categories": [
         "BatteryCell",
         "CoinCase",
@@ -4927,7 +4938,7 @@
         "durability"
       ],
       "positive_electrode": "LithiumIronPhosphate",
-      "negative_electrode": "Carbon",
+      "negative_electrode": "LithiumMetal",
       "case": "CoinCase",
       "manufacturer": "Labmade",
       "battery_model": "Labmade"
@@ -6864,6 +6875,72 @@
       "case": "R18650",
       "manufacturer": "Samsung SDI",
       "battery_model": "INR18650-20R"
+    },
+    {
+      "id": "bdc_000443",
+      "title": "Myanmar PV-Battery System Field Telemetry",
+      "keywords": "bdc_000443 myanmar pv-battery system field telemetry batterypack two pv-battery systems (81.92 and 122.88 kwh) under frequent grid outages field timeseriesdataset outage-aware energy management and battery reserve of pv-battery systems under supply scarcity. vsb - technical university of ostrava všb – technická univerzita ostrava vsb-tuo",
+      "categories": [
+        "BatteryPack",
+        "Two PV-battery systems (81.92 and 122.88 kWh) under frequent grid outages",
+        "field"
+      ],
+      "positive_electrode": null,
+      "negative_electrode": null,
+      "case": null,
+      "manufacturer": null,
+      "battery_model": null
+    },
+    {
+      "id": "bdc_000444",
+      "title": "Second-Life NCR18650GA Deep Ageing",
+      "keywords": "bdc_000444 second-life ncr18650ga deep ageing panasonic ncr18650ga r18650 lithiumnickelcobaltaluminiumoxide batterycell lithiumnickelcobaltaluminiumoxide r18650 retired panasonic ncr18650ga cells in three retirement scenarios durability timeseriesdataset cross-dimensional ageing assessment of second-life lithium-ion cells.",
+      "categories": [
+        "BatteryCell",
+        "LithiumNickelCobaltAluminiumOxide",
+        "R18650",
+        "Retired Panasonic NCR18650GA cells in three retirement scenarios",
+        "durability"
+      ],
+      "positive_electrode": "LithiumNickelCobaltAluminiumOxide",
+      "negative_electrode": null,
+      "case": "R18650",
+      "manufacturer": "Panasonic",
+      "battery_model": "NCR18650GA"
+    },
+    {
+      "id": "bdc_000445",
+      "title": "Bitcraze 350 mAh LiPo Rate Discharges",
+      "keywords": "bdc_000445 bitcraze 350 mah lipo rate discharges bitcraze pouchcell batterycell five 350 mah single-cell lipo drone batteries, new and used pouchcell performance timeseriesdataset rate-dependent discharge behaviour of small lipo drone batteries, new and used. esslingen university of applied sciences hochschule esslingen ku leuven katholieke universiteit leuven",
+      "categories": [
+        "BatteryCell",
+        "Five 350 mAh single-cell LiPo drone batteries, new and used",
+        "PouchCell",
+        "performance"
+      ],
+      "positive_electrode": null,
+      "negative_electrode": null,
+      "case": "PouchCell",
+      "manufacturer": "Bitcraze",
+      "battery_model": null
+    },
+    {
+      "id": "bdc_000446",
+      "title": "Multimodal Battery Anomaly Dataset (MBAD)",
+      "keywords": "bdc_000446 multimodal battery anomaly dataset (mbad) mgl spim11309102-gl40 pouchcase nmc graphite batterycell nmc one 40 ah mgl gl40 pouch cell, normal and induced anomalous conditions pouchcase performance safety timeseriesdataset early detection of thermal and electrical anomalies in lithium-ion cells from sensor data and infrared images. insa strasbourg institut national des sciences appliquées de strasbourg",
+      "categories": [
+        "BatteryCell",
+        "NMC",
+        "One 40 Ah MGL GL40 pouch cell, normal and induced anomalous conditions",
+        "PouchCase",
+        "performance",
+        "safety"
+      ],
+      "positive_electrode": "NMC",
+      "negative_electrode": "Graphite",
+      "case": "PouchCase",
+      "manufacturer": "MGL",
+      "battery_model": "SPIM11309102-GL40"
     }
   ]
 }

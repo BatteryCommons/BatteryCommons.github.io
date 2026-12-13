@@ -3115,16 +3115,22 @@
 <http://batterydata.commons/dataset/bdc_000107> <http://www.w3.org/ns/dcat#landingPage> <https://github.com/Cogswell-Scientific-LLC/cylindrical_battery_CT_vs_SOC> .
 <http://batterydata.commons/dataset/bdc_000108#publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Organization> .
 <http://batterydata.commons/dataset/bdc_000108#publisher> <http://xmlns.com/foaf/0.1/name> "University of Münster" .
+<http://batterydata.commons/dataset/bdc_000108> <http://batterydata.commons/resource/negativeElectrode> "Indium-lithium alloy" .
+<http://batterydata.commons/dataset/bdc_000108> <http://batterydata.commons/resource/positiveElectrode> "LithiumNickelManganeseCobaltOxide (NCM-LPSCl composite)" .
 <http://batterydata.commons/dataset/bdc_000108> <http://purl.org/dc/terms/abstract> "Joint-domain impedance spectroscopy for solid-state batteries: enabling accelerated characterization and data-driven insight."@en .
 <http://batterydata.commons/dataset/bdc_000108> <http://purl.org/dc/terms/creator> "Jake Huang" .
 <http://batterydata.commons/dataset/bdc_000108> <http://purl.org/dc/terms/creator> "Wolfgang Zeier" .
-<http://batterydata.commons/dataset/bdc_000108> <http://purl.org/dc/terms/description> "This dataset contains time-domain and frequency-domain impedance measurements for solid-state batteries, including current-interruption records and distribution-of-relaxation-times results."@en .
+<http://batterydata.commons/dataset/bdc_000108> <http://purl.org/dc/terms/description> "This dataset contains time-domain and frequency-domain impedance measurements for solid-state batteries, including current-interruption records and distribution-of-relaxation-times results. The cells are Steel|NCM-LPSCl|LPSCl|InLi|Steel half cells (two operando cells cycled at 0.1C and 0.5C, three validation cells) and an InLi|LPSCl|InLi symmetric cell, measured at 25 °C under 50 MPa with a BioLogic VMP-300. Hybrid measurements combine high-frequency EIS with a time-domain current perturbation and are validated against conventional EIS from 7 MHz to 1 mHz. The repository holds EC-Lab .mpr files with CSV exports, the measurement-configuration scripts and the analysis notebooks."@en .
 <http://batterydata.commons/dataset/bdc_000108> <http://purl.org/dc/terms/identifier> "bdc_000108" .
 <http://batterydata.commons/dataset/bdc_000108> <http://purl.org/dc/terms/issued> "2026" .
 <http://batterydata.commons/dataset/bdc_000108> <http://purl.org/dc/terms/publisher> <http://batterydata.commons/dataset/bdc_000108#publisher> .
 <http://batterydata.commons/dataset/bdc_000108> <http://purl.org/dc/terms/references> <https://doi.org/10.1021/acsenergylett.5c03055> .
 <http://batterydata.commons/dataset/bdc_000108> <http://purl.org/dc/terms/title> "Joint-Domain Impedance Spectroscopy Dataset for Solid-State Batteries"@en .
+<http://batterydata.commons/dataset/bdc_000108> <http://schema.org/productID> "Pressed solid-state test cell (50 MPa)" .
 <http://batterydata.commons/dataset/bdc_000108> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Dataset> .
+<http://batterydata.commons/dataset/bdc_000108> <http://www.w3.org/ns/dcat#keyword> "BatteryCell" .
+<http://batterydata.commons/dataset/bdc_000108> <http://www.w3.org/ns/dcat#keyword> "LithiumNickelManganeseCobaltOxide (NCM-LPSCl composite)" .
+<http://batterydata.commons/dataset/bdc_000108> <http://www.w3.org/ns/dcat#keyword> "Pressed solid-state test cell (50 MPa)" .
 <http://batterydata.commons/dataset/bdc_000108> <http://www.w3.org/ns/dcat#keyword> "performance" .
 <http://batterydata.commons/dataset/bdc_000108> <http://www.w3.org/ns/dcat#landingPage> <https://doi.org/10.17879/40978460882> .
 <http://batterydata.commons/dataset/bdc_000109#publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Organization> .
@@ -8595,11 +8601,11 @@
 <http://batterydata.commons/dataset/bdc_000321> <http://www.w3.org/ns/dcat#landingPage> <https://doi.org/10.17632/z95cb7f9mr.2> .
 <http://batterydata.commons/dataset/bdc_000322#publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Organization> .
 <http://batterydata.commons/dataset/bdc_000322#publisher> <http://xmlns.com/foaf/0.1/name> "Tianjin University" .
-<http://batterydata.commons/dataset/bdc_000322> <http://batterydata.commons/resource/negativeElectrode> "Carbon" .
+<http://batterydata.commons/dataset/bdc_000322> <http://batterydata.commons/resource/negativeElectrode> "LithiumMetal" .
 <http://batterydata.commons/dataset/bdc_000322> <http://batterydata.commons/resource/positiveElectrode> "LithiumIronPhosphate" .
 <http://batterydata.commons/dataset/bdc_000322> <http://purl.org/dc/terms/abstract> "It is about ultrasonic and electrochemical data for charge and discharge cycles of solid state lithium batteries."@en .
 <http://batterydata.commons/dataset/bdc_000322> <http://purl.org/dc/terms/creator> "Yibo Hao" .
-<http://batterydata.commons/dataset/bdc_000322> <http://purl.org/dc/terms/description> "This dataset contains synchronized ultrasonic and electrochemical measurements from charge-discharge cycling of a laboratory-made LFP solid-state coin cell. The cell was cycled at C/2 and 60 °C, with time, current, voltage, and ultrasonic data provided in spreadsheet format."@en .
+<http://batterydata.commons/dataset/bdc_000322> <http://purl.org/dc/terms/description> "This dataset contains synchronized ultrasonic and electrochemical measurements from charge-discharge cycling of a laboratory-made LFP solid-state coin cell (CR2032) from Tianjin University. The cell has a LiFePO4 cathode, a lithium-metal anode and an LZP + PEO composite solid electrolyte (19 mm diameter, 90 µm thick). It was activated at 0.1C and cycled at C/2 between 2.5 and 4.2 V at 60 °C on a LAND battery test system, with ultrasonic monitoring by a Ritec RAM-5000-SNAP at 2.5 MHz; time, current, voltage and ultrasonic data are provided in spreadsheet format."@en .
 <http://batterydata.commons/dataset/bdc_000322> <http://purl.org/dc/terms/identifier> "bdc_000322" .
 <http://batterydata.commons/dataset/bdc_000322> <http://purl.org/dc/terms/issued> "2025" .
 <http://batterydata.commons/dataset/bdc_000322> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
@@ -12203,6 +12209,113 @@
 <http://batterydata.commons/dataset/bdc_000441> <http://www.w3.org/ns/dcat#landingPage> <https://data.mendeley.com/datasets/y328pbyvy4> .
 <http://batterydata.commons/dataset/bdc_000441> <http://www.w3.org/ns/dcat#landingPage> <https://doi.org/10.17632/y328pbyvy4.3> .
 <http://batterydata.commons/dataset/bdc_000441> <http://www.w3.org/ns/dcat#landingPage> <https://doi.org/10.17632/y328pbyvy4> .
+<http://batterydata.commons/dataset/bdc_000443#publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Organization> .
+<http://batterydata.commons/dataset/bdc_000443#publisher> <http://xmlns.com/foaf/0.1/name> "VSB - Technical University of Ostrava; West Yangon Technological University" .
+<http://batterydata.commons/dataset/bdc_000443> <http://purl.org/dc/terms/abstract> "Outage-aware energy management and battery reserve of PV-battery systems under supply scarcity."@en .
+<http://batterydata.commons/dataset/bdc_000443> <http://purl.org/dc/terms/creator> "Dagmar Juchelkova" .
+<http://batterydata.commons/dataset/bdc_000443> <http://purl.org/dc/terms/creator> "HninYiAye Aye" .
+<http://batterydata.commons/dataset/bdc_000443> <http://purl.org/dc/terms/creator> "Libor Štěpanec" .
+<http://batterydata.commons/dataset/bdc_000443> <http://purl.org/dc/terms/creator> "ohn zin lin" .
+<http://batterydata.commons/dataset/bdc_000443> <http://purl.org/dc/terms/description> "Field operating data of two photovoltaic-battery energy storage systems in Myanmar, published by VSB - Technical University of Ostrava with West Yangon Technological University. Site 1 has 49.5 kWp of PV, a 50 kW inverter, a standby generator and an 8S2P bank of 100 Ah battery modules (81.92 kWh modelled nominal energy); Site 2 has 50.0 kWp of PV, a 50 kW inverter and a 12S2P bank (122.88 kWh) on the public grid without the same generator back-up. Five-minute telemetry from 6 March to 31 August 2026 gives PV, load, external-AC/grid and battery power, battery state of charge, three-phase voltage, grid frequency and load-bus voltage; longer PV and load histories start in September 2024 (Site 1) and September 2025 (Site 2). Battery voltage, current and temperature are not included, the battery chemistry is not stated, and missing telemetry is kept as missing."@en .
+<http://batterydata.commons/dataset/bdc_000443> <http://purl.org/dc/terms/identifier> "bdc_000443" .
+<http://batterydata.commons/dataset/bdc_000443> <http://purl.org/dc/terms/issued> "2026" .
+<http://batterydata.commons/dataset/bdc_000443> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
+<http://batterydata.commons/dataset/bdc_000443> <http://purl.org/dc/terms/publisher> <http://batterydata.commons/dataset/bdc_000443#publisher> .
+<http://batterydata.commons/dataset/bdc_000443> <http://purl.org/dc/terms/title> "Myanmar PV-Battery System Field Telemetry"@en .
+<http://batterydata.commons/dataset/bdc_000443> <http://purl.org/dc/terms/type> "TimeSeriesDataSet" .
+<http://batterydata.commons/dataset/bdc_000443> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Dataset> .
+<http://batterydata.commons/dataset/bdc_000443> <http://www.w3.org/ns/dcat#distribution> _:cb12cfd479fbd2ce8a1aee29260f305f4d3196cf5b73df7fddd3a07bf845955f8c1 .
+<http://batterydata.commons/dataset/bdc_000443> <http://www.w3.org/ns/dcat#distribution> _:cb14682531e882d5b82bb62824e5e49f21d9d875793df3d76e30118a28da6c2b620 .
+<http://batterydata.commons/dataset/bdc_000443> <http://www.w3.org/ns/dcat#distribution> _:cbabb9b38138a5ea628aa80c33cb0ca2a98e728616976af91f33b2ae787e00d211 .
+<http://batterydata.commons/dataset/bdc_000443> <http://www.w3.org/ns/dcat#distribution> _:cbe8906e151c59fc5754398ae2a77202cce77a7ff1359c6a512051a829eea716bb .
+<http://batterydata.commons/dataset/bdc_000443> <http://www.w3.org/ns/dcat#distribution> _:cbf9a7a2d4e28eb91f8819f6cf69f8a801679064a32c3242c1c5a8a3934d96447a .
+<http://batterydata.commons/dataset/bdc_000443> <http://www.w3.org/ns/dcat#keyword> "BatteryPack" .
+<http://batterydata.commons/dataset/bdc_000443> <http://www.w3.org/ns/dcat#keyword> "Two PV-battery systems (81.92 and 122.88 kWh) under frequent grid outages" .
+<http://batterydata.commons/dataset/bdc_000443> <http://www.w3.org/ns/dcat#keyword> "field" .
+<http://batterydata.commons/dataset/bdc_000443> <http://www.w3.org/ns/dcat#landingPage> <https://doi.org/10.5281/zenodo.24679133> .
+<http://batterydata.commons/dataset/bdc_000443> <http://www.w3.org/ns/dcat#landingPage> <https://zenodo.org/records/24679133> .
+<http://batterydata.commons/dataset/bdc_000444> <http://batterydata.commons/resource/positiveElectrode> "LithiumNickelCobaltAluminiumOxide" .
+<http://batterydata.commons/dataset/bdc_000444> <http://purl.org/dc/terms/abstract> "Cross-dimensional ageing assessment of second-life lithium-ion cells."@en .
+<http://batterydata.commons/dataset/bdc_000444> <http://purl.org/dc/terms/creator> "Guangzheng Lyu" .
+<http://batterydata.commons/dataset/bdc_000444> <http://purl.org/dc/terms/creator> "Heng Zhang" .
+<http://batterydata.commons/dataset/bdc_000444> <http://purl.org/dc/terms/creator> "Qiang Miao" .
+<http://batterydata.commons/dataset/bdc_000444> <http://purl.org/dc/terms/description> "Raw ageing data of retired Panasonic NCR18650GA lithium-ion cells for second-life assessment, covering early, normal and secondary retirement scenarios, by Guangzheng Lyu, Heng Zhang and Qiang Miao. The data give cycling measurements and pulse-inspection relaxation voltages and are deposited on Zenodo in eight parts (Part 1 alone is about 36 GB of ZIP archives). Processed features and MATLAB code of the same study are registered as bdc_000336."@en .
+<http://batterydata.commons/dataset/bdc_000444> <http://purl.org/dc/terms/identifier> "bdc_000444" .
+<http://batterydata.commons/dataset/bdc_000444> <http://purl.org/dc/terms/issued> "2025" .
+<http://batterydata.commons/dataset/bdc_000444> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
+<http://batterydata.commons/dataset/bdc_000444> <http://purl.org/dc/terms/title> "Second-Life NCR18650GA Deep Ageing"@en .
+<http://batterydata.commons/dataset/bdc_000444> <http://purl.org/dc/terms/type> "TimeSeriesDataSet" .
+<http://batterydata.commons/dataset/bdc_000444> <http://schema.org/manufacturer> "Panasonic" .
+<http://batterydata.commons/dataset/bdc_000444> <http://schema.org/model> "NCR18650GA" .
+<http://batterydata.commons/dataset/bdc_000444> <http://schema.org/productID> "R18650" .
+<http://batterydata.commons/dataset/bdc_000444> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Dataset> .
+<http://batterydata.commons/dataset/bdc_000444> <http://www.w3.org/ns/dcat#keyword> "BatteryCell" .
+<http://batterydata.commons/dataset/bdc_000444> <http://www.w3.org/ns/dcat#keyword> "LithiumNickelCobaltAluminiumOxide" .
+<http://batterydata.commons/dataset/bdc_000444> <http://www.w3.org/ns/dcat#keyword> "R18650" .
+<http://batterydata.commons/dataset/bdc_000444> <http://www.w3.org/ns/dcat#keyword> "Retired Panasonic NCR18650GA cells in three retirement scenarios" .
+<http://batterydata.commons/dataset/bdc_000444> <http://www.w3.org/ns/dcat#keyword> "durability" .
+<http://batterydata.commons/dataset/bdc_000444> <http://www.w3.org/ns/dcat#landingPage> <https://doi.org/10.5281/zenodo.17903965> .
+<http://batterydata.commons/dataset/bdc_000444> <http://www.w3.org/ns/dcat#landingPage> <https://doi.org/10.5281/zenodo.17904750> .
+<http://batterydata.commons/dataset/bdc_000444> <http://www.w3.org/ns/dcat#landingPage> <https://doi.org/10.5281/zenodo.17912802> .
+<http://batterydata.commons/dataset/bdc_000444> <http://www.w3.org/ns/dcat#landingPage> <https://doi.org/10.5281/zenodo.17912817> .
+<http://batterydata.commons/dataset/bdc_000444> <http://www.w3.org/ns/dcat#landingPage> <https://doi.org/10.5281/zenodo.17912830> .
+<http://batterydata.commons/dataset/bdc_000444> <http://www.w3.org/ns/dcat#landingPage> <https://doi.org/10.5281/zenodo.17913096> .
+<http://batterydata.commons/dataset/bdc_000444> <http://www.w3.org/ns/dcat#landingPage> <https://doi.org/10.5281/zenodo.17913615> .
+<http://batterydata.commons/dataset/bdc_000444> <http://www.w3.org/ns/dcat#landingPage> <https://doi.org/10.5281/zenodo.17913645> .
+<http://batterydata.commons/dataset/bdc_000444> <http://www.w3.org/ns/dcat#landingPage> <https://doi.org/10.5281/zenodo.18633811> .
+<http://batterydata.commons/dataset/bdc_000445#publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Organization> .
+<http://batterydata.commons/dataset/bdc_000445#publisher> <http://xmlns.com/foaf/0.1/name> "Esslingen University of Applied Sciences; KU Leuven" .
+<http://batterydata.commons/dataset/bdc_000445> <http://purl.org/dc/terms/abstract> "Rate-dependent discharge behaviour of small LiPo drone batteries, new and used."@en .
+<http://batterydata.commons/dataset/bdc_000445> <http://purl.org/dc/terms/creator> "Constantin Blessing" .
+<http://batterydata.commons/dataset/bdc_000445> <http://purl.org/dc/terms/creator> "Julian Staiger" .
+<http://batterydata.commons/dataset/bdc_000445> <http://purl.org/dc/terms/creator> "Luca Steinmann" .
+<http://batterydata.commons/dataset/bdc_000445> <http://purl.org/dc/terms/creator> "Marc Hüttenberger" .
+<http://batterydata.commons/dataset/bdc_000445> <http://purl.org/dc/terms/description> "Charge and discharge measurements of single-cell 350 mAh lithium-polymer drone batteries from Bitcraze (3.7 V nominal, 4.2 V maximum), recorded at Esslingen University of Applied Sciences in December 2026 in the Smart Factory Grids project. Five cells were tested, three new (A2 to A4) and two used with an unknown history (B1, B2). Each cell was discharged once at 300 mA, 1500 mA and 2000 mA to 3.0 V and recharged at 300 mA to 4.2 V with a constant-voltage stage to about 45 mA, with at least 10 minutes of rest, on a Graupner UltraDuoPlus 60 charger at room temperature (about 20 °C, not controlled). Voltage and current are logged every second; cell temperature was not measured. The record holds 30 CSV files exported by the charger software, a MATLAB file with all data and a file map."@en .
+<http://batterydata.commons/dataset/bdc_000445> <http://purl.org/dc/terms/identifier> "bdc_000445" .
+<http://batterydata.commons/dataset/bdc_000445> <http://purl.org/dc/terms/issued> "2026" .
+<http://batterydata.commons/dataset/bdc_000445> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
+<http://batterydata.commons/dataset/bdc_000445> <http://purl.org/dc/terms/publisher> <http://batterydata.commons/dataset/bdc_000445#publisher> .
+<http://batterydata.commons/dataset/bdc_000445> <http://purl.org/dc/terms/title> "Bitcraze 350 mAh LiPo Rate Discharges"@en .
+<http://batterydata.commons/dataset/bdc_000445> <http://purl.org/dc/terms/type> "TimeSeriesDataSet" .
+<http://batterydata.commons/dataset/bdc_000445> <http://schema.org/manufacturer> "Bitcraze" .
+<http://batterydata.commons/dataset/bdc_000445> <http://schema.org/productID> "PouchCell" .
+<http://batterydata.commons/dataset/bdc_000445> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Dataset> .
+<http://batterydata.commons/dataset/bdc_000445> <http://www.w3.org/ns/dcat#distribution> _:cb1154cb401f33af32f6d50617307f6a1f4e77563b59627bee8b2bb76756b7ea902 .
+<http://batterydata.commons/dataset/bdc_000445> <http://www.w3.org/ns/dcat#distribution> _:cb12d08b9e8ce42bcdf5ccb08ab178341337b0c8b5bf5154330cd9ddf2a62b39dd0 .
+<http://batterydata.commons/dataset/bdc_000445> <http://www.w3.org/ns/dcat#distribution> _:cb14fc19662bf0b49b7230f2a0ba7d973819706194adf457a755eeba15fe79915f7 .
+<http://batterydata.commons/dataset/bdc_000445> <http://www.w3.org/ns/dcat#distribution> _:cbd41d09bd9c4e4c79223babb20f9d048632c6fe3e418e81e899680d0abcdc44f7 .
+<http://batterydata.commons/dataset/bdc_000445> <http://www.w3.org/ns/dcat#keyword> "BatteryCell" .
+<http://batterydata.commons/dataset/bdc_000445> <http://www.w3.org/ns/dcat#keyword> "Five 350 mAh single-cell LiPo drone batteries, new and used" .
+<http://batterydata.commons/dataset/bdc_000445> <http://www.w3.org/ns/dcat#keyword> "PouchCell" .
+<http://batterydata.commons/dataset/bdc_000445> <http://www.w3.org/ns/dcat#keyword> "performance" .
+<http://batterydata.commons/dataset/bdc_000445> <http://www.w3.org/ns/dcat#landingPage> <https://doi.org/10.5281/zenodo.25016878> .
+<http://batterydata.commons/dataset/bdc_000445> <http://www.w3.org/ns/dcat#landingPage> <https://zenodo.org/records/25016878> .
+<http://batterydata.commons/dataset/bdc_000446#publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Organization> .
+<http://batterydata.commons/dataset/bdc_000446#publisher> <http://xmlns.com/foaf/0.1/name> "INSA Strasbourg" .
+<http://batterydata.commons/dataset/bdc_000446> <http://batterydata.commons/resource/negativeElectrode> "Graphite" .
+<http://batterydata.commons/dataset/bdc_000446> <http://batterydata.commons/resource/positiveElectrode> "NMC" .
+<http://batterydata.commons/dataset/bdc_000446> <http://purl.org/dc/terms/abstract> "Early detection of thermal and electrical anomalies in lithium-ion cells from sensor data and infrared images."@en .
+<http://batterydata.commons/dataset/bdc_000446> <http://purl.org/dc/terms/creator> "Marwa Zitouni" .
+<http://batterydata.commons/dataset/bdc_000446> <http://purl.org/dc/terms/creator> "Slimane Arbaoui" .
+<http://batterydata.commons/dataset/bdc_000446> <http://purl.org/dc/terms/description> "Multimodal anomaly-detection data of one 40 Ah automotive lithium-ion pouch cell (MGL SPIM11309102-GL40, 3.65 V nominal, 2.5 to 4.2 V) from INSA Strasbourg, recorded in an environmental chamber in November 2025. Twelve normal recordings cover constant-current discharges from full charge to 2.5 V at 1C to 3.5C, HPPC tests with 10 s pulses at 1C to 4C and 40 s rests from 100 to 20% state of charge in 10% steps, and the London and Paris bus drive cycles; two 2C cycles add induced anomalies (external overheating, thermal imbalance, infrared reflection artefacts and a sensor-loss segment), with 11,600 labelled anomalous samples. Voltage, current, three cell-surface thermocouples and the ambient temperature are logged at 10 Hz (2,075,116 rows), with 24,611 radiometric infrared images from a FLIR E96 camera. The deposit also holds annotation tables, processed Parquet files and Python code to load the data and reproduce the paper."@en .
+<http://batterydata.commons/dataset/bdc_000446> <http://purl.org/dc/terms/identifier> "bdc_000446" .
+<http://batterydata.commons/dataset/bdc_000446> <http://purl.org/dc/terms/issued> "2026" .
+<http://batterydata.commons/dataset/bdc_000446> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
+<http://batterydata.commons/dataset/bdc_000446> <http://purl.org/dc/terms/publisher> <http://batterydata.commons/dataset/bdc_000446#publisher> .
+<http://batterydata.commons/dataset/bdc_000446> <http://purl.org/dc/terms/references> <https://doi.org/10.1016/j.egyai.2026.100816> .
+<http://batterydata.commons/dataset/bdc_000446> <http://purl.org/dc/terms/title> "Multimodal Battery Anomaly Dataset (MBAD)"@en .
+<http://batterydata.commons/dataset/bdc_000446> <http://purl.org/dc/terms/type> "TimeSeriesDataSet" .
+<http://batterydata.commons/dataset/bdc_000446> <http://schema.org/manufacturer> "MGL" .
+<http://batterydata.commons/dataset/bdc_000446> <http://schema.org/model> "SPIM11309102-GL40" .
+<http://batterydata.commons/dataset/bdc_000446> <http://schema.org/productID> "PouchCase" .
+<http://batterydata.commons/dataset/bdc_000446> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Dataset> .
+<http://batterydata.commons/dataset/bdc_000446> <http://www.w3.org/ns/dcat#keyword> "BatteryCell" .
+<http://batterydata.commons/dataset/bdc_000446> <http://www.w3.org/ns/dcat#keyword> "NMC" .
+<http://batterydata.commons/dataset/bdc_000446> <http://www.w3.org/ns/dcat#keyword> "One 40 Ah MGL GL40 pouch cell, normal and induced anomalous conditions" .
+<http://batterydata.commons/dataset/bdc_000446> <http://www.w3.org/ns/dcat#keyword> "PouchCase" .
+<http://batterydata.commons/dataset/bdc_000446> <http://www.w3.org/ns/dcat#keyword> "performance" .
+<http://batterydata.commons/dataset/bdc_000446> <http://www.w3.org/ns/dcat#keyword> "safety" .
+<http://batterydata.commons/dataset/bdc_000446> <http://www.w3.org/ns/dcat#landingPage> <https://pount.unistra.fr/p/sets/337d377f-90ba-4d55-9603-6a7e64711e58> .
 <http://batterydata.commons/resource/catalog> <http://purl.org/dc/terms/title> "Battery Data Commons Catalog"@en .
 <http://batterydata.commons/resource/catalog> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Catalog> .
 <http://batterydata.commons/resource/catalog> <http://www.w3.org/ns/dcat#dataset> <http://batterydata.commons/dataset/bdc_000001> .
@@ -12602,6 +12715,10 @@
 <http://batterydata.commons/resource/catalog> <http://www.w3.org/ns/dcat#dataset> <http://batterydata.commons/dataset/bdc_000439> .
 <http://batterydata.commons/resource/catalog> <http://www.w3.org/ns/dcat#dataset> <http://batterydata.commons/dataset/bdc_000440> .
 <http://batterydata.commons/resource/catalog> <http://www.w3.org/ns/dcat#dataset> <http://batterydata.commons/dataset/bdc_000441> .
+<http://batterydata.commons/resource/catalog> <http://www.w3.org/ns/dcat#dataset> <http://batterydata.commons/dataset/bdc_000443> .
+<http://batterydata.commons/resource/catalog> <http://www.w3.org/ns/dcat#dataset> <http://batterydata.commons/dataset/bdc_000444> .
+<http://batterydata.commons/resource/catalog> <http://www.w3.org/ns/dcat#dataset> <http://batterydata.commons/dataset/bdc_000445> .
+<http://batterydata.commons/resource/catalog> <http://www.w3.org/ns/dcat#dataset> <http://batterydata.commons/dataset/bdc_000446> .
 <http://doi.org/10.17531/ein.2022.2.13> <http://purl.org/dc/terms/creator> "Damian Burzyński" .
 <https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/batt.202000160> <http://purl.org/dc/terms/bibliographicCitation> "raj2020investigation" .
 <https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/batt.202000160> <http://purl.org/dc/terms/creator> "Andrew A. Wang" .
@@ -12916,6 +13033,11 @@
 <https://doi.org/10.1016/j.egyai.2022.100158> <http://purl.org/dc/terms/creator> "Haijun Ruan" .
 <https://doi.org/10.1016/j.egyai.2022.100158> <http://purl.org/dc/terms/creator> "Jingyi Chen" .
 <https://doi.org/10.1016/j.egyai.2022.100158> <http://purl.org/dc/terms/creator> "Weilong Ai" .
+<https://doi.org/10.1016/j.egyai.2026.100816> <http://purl.org/dc/terms/creator> "Ahmed Samet" .
+<https://doi.org/10.1016/j.egyai.2026.100816> <http://purl.org/dc/terms/creator> "Franco Giustozzi" .
+<https://doi.org/10.1016/j.egyai.2026.100816> <http://purl.org/dc/terms/creator> "Marwa Zitouni" .
+<https://doi.org/10.1016/j.egyai.2026.100816> <http://purl.org/dc/terms/creator> "Slimane Arbaoui" .
+<https://doi.org/10.1016/j.egyai.2026.100816> <http://purl.org/dc/terms/creator> "Tedjani Mesbahi" .
 <https://doi.org/10.1016/j.electacta.2019.135317> <http://purl.org/dc/terms/bibliographicCitation> "Li, X.; Huang, Z. (2019). Performance analysis and modeling of three energy storage devices for electric vehicle applications over a wide temperature range. Electrochimica Acta, 135317. https://doi.org/10.1016/j.electacta.2019.135317" .
 <https://doi.org/10.1016/j.electacta.2019.135317> <http://purl.org/dc/terms/creator> "Jindong Tian" .
 <https://doi.org/10.1016/j.electacta.2019.135317> <http://purl.org/dc/terms/creator> "Teng Long" .
@@ -14562,6 +14684,8 @@ _:cb1148851bfa4c1c45c52b08a6b6209bf9233dbcd37c5a642dd9cf7ebdcfee0799d <http://ww
 _:cb1148851bfa4c1c45c52b08a6b6209bf9233dbcd37c5a642dd9cf7ebdcfee0799d <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/19608839/files/VZ1_042_021_CVUT_D_0039_v1.csv?download=1> .
 _:cb115289d33dfe3151051f2ab515d7ed04b947b3ae24ef6f29d74016e4b2364a1b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
 _:cb115289d33dfe3151051f2ab515d7ed04b947b3ae24ef6f29d74016e4b2364a1b5 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/18925051/files/Cell003_Form_50uA_25T_30RH_Cycle1to10_03_GEIS_CA3.mpr?download=1> .
+_:cb1154cb401f33af32f6d50617307f6a1f4e77563b59627bee8b2bb76756b7ea902 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:cb1154cb401f33af32f6d50617307f6a1f4e77563b59627bee8b2bb76756b7ea902 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/25016878/files/3_all_data.mat?download=1> .
 _:cb1157b170622a01d2921f36d8ca5b64adc4a02e58e4463e4ddf70d39918fb0d05b <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
 _:cb1157b170622a01d2921f36d8ca5b64adc4a02e58e4463e4ddf70d39918fb0d05b <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/15657829/files/VZ5_008_021_VUT_D_0008_v2.txt?download=1> .
 _:cb1158daf9348888ebac305cb48f36f12bba827cf93a726f28354b77859111adde4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
@@ -14844,6 +14968,10 @@ _:cb12cebb2e086d7b7aca7d5ee73ae79b2db7118cabb3cc4092e5bead6267bd76460 <http://ww
 _:cb12cebb2e086d7b7aca7d5ee73ae79b2db7118cabb3cc4092e5bead6267bd76460 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/18694513/files/1-Proposed.zip?download=1> .
 _:cb12cf082b5327b1e7b4484af4c49aeeeb34eb7130454c1c39caf5c0d70a35e015b <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
 _:cb12cf082b5327b1e7b4484af4c49aeeeb34eb7130454c1c39caf5c0d70a35e015b <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/12091223/files/Data_ID_11.zip?download=1> .
+_:cb12cfd479fbd2ce8a1aee29260f305f4d3196cf5b73df7fddd3a07bf845955f8c1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:cb12cfd479fbd2ce8a1aee29260f305f4d3196cf5b73df7fddd3a07bf845955f8c1 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/24679133/files/Site2-InverterDetail_5min_6mo_Mar-Aug2026.csv?download=1> .
+_:cb12d08b9e8ce42bcdf5ccb08ab178341337b0c8b5bf5154330cd9ddf2a62b39dd0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:cb12d08b9e8ce42bcdf5ccb08ab178341337b0c8b5bf5154330cd9ddf2a62b39dd0 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/25016878/files/0_README.txt?download=1> .
 _:cb12d4fd0799999fc90cb6f0547972c92e04447bb0149346cf5aac4aaaaa8544228 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
 _:cb12d4fd0799999fc90cb6f0547972c92e04447bb0149346cf5aac4aaaaa8544228 <http://www.w3.org/ns/dcat#downloadURL> <https://data.mendeley.com/public-api/zip/b5mj79w5w9/download/2> .
 _:cb12d7754506ae56efae26c9cd7e98a384267b916148befe5cb8c8597ded393dc57 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
@@ -15110,6 +15238,8 @@ _:cb14624dcdad979c051289b0681bca68deaaeac648145c9a451727ffa409b5ffc12 <http://ww
 _:cb14624dcdad979c051289b0681bca68deaaeac648145c9a451727ffa409b5ffc12 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/22301764/files/5_Documentation.7z?download=1> .
 _:cb14631e803fc365abd540458b8c9ca0f81fa19437e823b50353f0350acfff06652 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
 _:cb14631e803fc365abd540458b8c9ca0f81fa19437e823b50353f0350acfff06652 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/14956635/files/LIB_NMC_4680_cell1.EXO?download=1> .
+_:cb14682531e882d5b82bb62824e5e49f21d9d875793df3d76e30118a28da6c2b620 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:cb14682531e882d5b82bb62824e5e49f21d9d875793df3d76e30118a28da6c2b620 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/24679133/files/README-PV_BESS_Resilience_Two_Site.txt?download=1> .
 _:cb146962e6fab6bf51ee2e4756e9860e3fd6f88c46c2ef8154a2f77ff95a35d4cff <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
 _:cb146962e6fab6bf51ee2e4756e9860e3fd6f88c46c2ef8154a2f77ff95a35d4cff <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/14956635/files/LIB_LFP_4680_cell1.EXO?download=1> .
 _:cb147232362ee750fca1beb7676cb01a73eeeddb7da8afabeec8ac68922601f397b <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
@@ -15198,6 +15328,8 @@ _:cb14f5dc1829da6dcaf2106c1ecd025a01c582e63d8e53aa14182dd7c8074e9e33e <http://ww
 _:cb14f5dc1829da6dcaf2106c1ecd025a01c582e63d8e53aa14182dd7c8074e9e33e <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/10891871/files/Batch16.7z?download=1> .
 _:cb14f8966dd01feb4c7f051e03c934c26b29a565d218ed089ab4b5c2a75b4d1ec46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
 _:cb14f8966dd01feb4c7f051e03c934c26b29a565d218ed089ab4b5c2a75b4d1ec46 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/15657829/files/VZ5_008_021_VUT_D_0046_v1.txt?download=1> .
+_:cb14fc19662bf0b49b7230f2a0ba7d973819706194adf457a755eeba15fe79915f7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:cb14fc19662bf0b49b7230f2a0ba7d973819706194adf457a755eeba15fe79915f7 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/25016878/files/1_file_mapping.csv?download=1> .
 _:cb14fca41f1f42133ecd87f8d441ac210742332551d58f1aae71e31598e825c23eb <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
 _:cb14fca41f1f42133ecd87f8d441ac210742332551d58f1aae71e31598e825c23eb <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/12091223/files/Data_ID_01.zip?download=1> .
 _:cb14fe640bf07d5213c0d72c645fedeaf26e511dccc426ae71391198457cf487b78 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
@@ -16454,6 +16586,8 @@ _:cbab82d1fa74c71f114f59c6a07f7f58670158f9e9469318833cd9e4b0b9e5f5d2 <http://www
 _:cbab82d1fa74c71f114f59c6a07f7f58670158f9e9469318833cd9e4b0b9e5f5d2 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/18772167/files/N21700-BAK-CG50-DLR-cell42-EIS-SOC95-%20discharge.csv?download=1> .
 _:cbab9763070764b0cbd0a963eae8632f9b01b140fa5b4eda74fca688e7ff40f71e <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
 _:cbab9763070764b0cbd0a963eae8632f9b01b140fa5b4eda74fca688e7ff40f71e <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/12091223/files/Data_ID_17.zip?download=1> .
+_:cbabb9b38138a5ea628aa80c33cb0ca2a98e728616976af91f33b2ae787e00d211 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:cbabb9b38138a5ea628aa80c33cb0ca2a98e728616976af91f33b2ae787e00d211 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/24679133/files/Site1-System_5min_2yr_Sep2024-Aug2026.csv?download=1> .
 _:cbabe46d4ca89d2e2c32f82d1d6166bd9e95bdd8ecd25397f7be1ca5226811630b <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
 _:cbabe46d4ca89d2e2c32f82d1d6166bd9e95bdd8ecd25397f7be1ca5226811630b <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/22947521/files/Avista.feather?download=1> .
 _:cbac129dab18ca9e354e9ce350c3b7f438011a72bdaeb05048bea6296e409a10da <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
@@ -16740,6 +16874,8 @@ _:cbd401fa4e4af8deaf16eac7e3113a06dc4757e8b5f6e41b8ce976e3bf3a48e891 <http://www
 _:cbd401fa4e4af8deaf16eac7e3113a06dc4757e8b5f6e41b8ce976e3bf3a48e891 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/19107295/files/sintef__sintef-silicon-R2032-intelligent1-931301__20250405__p-ocv__RT.bdf.parquet?download=1> .
 _:cbd40ee94c9bf2ad4cdc4dd864f165de60fdfef0fb80a4d88bf980a02ebfbc5df2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
 _:cbd40ee94c9bf2ad4cdc4dd864f165de60fdfef0fb80a4d88bf980a02ebfbc5df2 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/22969739/files/DOD_ITEC_2026_4_Channel_6_Wb_1.CSV?download=1> .
+_:cbd41d09bd9c4e4c79223babb20f9d048632c6fe3e418e81e899680d0abcdc44f7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:cbd41d09bd9c4e4c79223babb20f9d048632c6fe3e418e81e899680d0abcdc44f7 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/25016878/files/2_csv_data.zip?download=1> .
 _:cbd4657a6dfdabd9ab8c1901c84c79f4387b8ed2d81bd4b55cfbd263e55e62b716 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
 _:cbd4657a6dfdabd9ab8c1901c84c79f4387b8ed2d81bd4b55cfbd263e55e62b716 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/8369275/files/pulse_neg_voltage.csv?download=1> .
 _:cbd46723ba3202bc06407e0070d94d6ceb28ae8c3a3082c1d8f127057e0e12d7ea <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
@@ -16908,6 +17044,8 @@ _:cbe854ce075b560300fc5fe2b83b3aecdbb047dcaec2395334b044a573abc6f621 <http://www
 _:cbe854ce075b560300fc5fe2b83b3aecdbb047dcaec2395334b044a573abc6f621 <http://www.w3.org/ns/dcat#downloadURL> <https://data.mendeley.com/public-api/zip/bf6fksxpp2/download/1> .
 _:cbe884928bde38ea0c894ed386e2c29072b4604529bc35897dd9a5453d58ea0852 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
 _:cbe884928bde38ea0c894ed386e2c29072b4604529bc35897dd9a5453d58ea0852 <http://www.w3.org/ns/dcat#downloadURL> <https://data.mendeley.com/public-api/zip/w48j7rn4x3/download/1> .
+_:cbe8906e151c59fc5754398ae2a77202cce77a7ff1359c6a512051a829eea716bb <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:cbe8906e151c59fc5754398ae2a77202cce77a7ff1359c6a512051a829eea716bb <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/24679133/files/Site2-System_5min_1yr_Sep2025-Aug2026.csv?download=1> .
 _:cbe89bb8c9ef6d1a44054af909e5d300b5d05094cd004298b9754f2ca2ef88511f <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
 _:cbe89bb8c9ef6d1a44054af909e5d300b5d05094cd004298b9754f2ca2ef88511f <http://www.w3.org/ns/dcat#downloadURL> <https://data.mendeley.com/public-api/zip/fywnpsjfpc/download/1> .
 _:cbe924af610fea88d3234a02f7751c1e09e74e04fefe6e39f1c886f2346204288f <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
@@ -17096,6 +17234,8 @@ _:cbf8f3529c7f024814975e11f7ffeb26d5067c6050311dab60b6b88f6c2479e2d5 <http://www
 _:cbf8f3529c7f024814975e11f7ffeb26d5067c6050311dab60b6b88f6c2479e2d5 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/19608839/files/VZ1_042_021_CVUT_D_0059_v1.csv?download=1> .
 _:cbf98ac909ded121fe2655b735661b6ae123cb854f74132a233d5d376f43452d09 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
 _:cbf98ac909ded121fe2655b735661b6ae123cb854f74132a233d5d376f43452d09 <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/18772167/files/N21700-BAK-CG50-DLR-052-ThermalDischarge-1p5C-30min-discharge.csv?download=1> .
+_:cbf9a7a2d4e28eb91f8819f6cf69f8a801679064a32c3242c1c5a8a3934d96447a <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:cbf9a7a2d4e28eb91f8819f6cf69f8a801679064a32c3242c1c5a8a3934d96447a <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/24679133/files/Site1-InverterDetail_5min_6mo_Mar-Aug2026.csv?download=1> .
 _:cbfa31c56317529e0b139797dadae92e71d349c0580562c2ed4e7ac495f4a120fc <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
 _:cbfa31c56317529e0b139797dadae92e71d349c0580562c2ed4e7ac495f4a120fc <http://www.w3.org/ns/dcat#downloadURL> <https://zenodo.org/records/10656500/files/GIS.zip?download=1> .
 _:cbfa4af11d240cc0d1ef52ebe2f4ee9ef49ae90fae3ff047a5bfe8821ad9956852 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .

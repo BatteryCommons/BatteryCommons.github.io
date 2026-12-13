@@ -1,0 +1,63 @@
+{
+  "version": "v11.12.2026",
+  "released_at_utc": "2026-12-11T09:05:32+00:00",
+  "released_at_london": "2026-12-11T09:05:32+00:00",
+  "timezone": "Europe/London",
+  "release_date": "2026-12-11",
+  "source_repository": "BatteryCommons/BatteryDataCommons",
+  "source_commit": "21bafd68d6d0626a2188281b730758e5eff5941f",
+  "content_sha256": "dcccc242a41d55c57cccef98bc0a84a45897863551c3ce1ac1ef883d0610775e",
+  "dataset_count": 397,
+  "tool_count": 61,
+  "excel_filename": "BatteryDataCommons_v11.12.2026.xlsx",
+  "excel_url": "releases/BatteryDataCommons_v11.12.2026.xlsx",
+  "sheets": [
+    "README",
+    "All_Datasets",
+    "Performance",
+    "Durability",
+    "Modelling",
+    "Field",
+    "Safety",
+    "Tools"
+  ],
+  "json_archive_url": "releases/BatteryDataCommons_v11.12.2026_json.zip",
+  "assets": {
+    "BatteryDataCommons_v11.12.2026.xlsx": {
+      "sha256": "1e24ac8f9e0a00e65d5fe3fffdfaaf7ec8907d71a7d8941c1072afbf4b50cfa0",
+      "bytes": 1245660
+    },
+    "BatteryDataCommons_v11.12.2026_json.zip": {
+      "sha256": "bcb6e67fa4daf6fd0f56a7a4368cb40862a556fca1cc1166dc2788e62aaf344f",
+      "bytes": 745927
+    },
+    "CHANGELOG.md": {
+      "sha256": "696173a318e4f006a514ff4169cae7b126012fd0e00220583fa0cd2c53f9726a",
+      "bytes": 353
+    },
+    "catalog.ttl": {
+      "sha256": "f734e36707f154cffe6584a72851aa08efce3965c797557fe27eba8d3ca71ded",
+      "bytes": 2422276
+    },
+    "datasets.jsonl": {
+      "sha256": "ddd88608f38c801d016bd2d1bfa69f07aaf4405a8a8a07f56130676f145dc62e",
+      "bytes": 1543223
+    },
+    "replaced_by.json": {
+      "sha256": "d4fb78682aeebc25e05d9cb29a4f1b0e5b0d72a76a062255f6ac6c456514633e",
+      "bytes": 213
+    },
+    "search_index.json": {
+      "sha256": "8e375a5cc1c87ad49e2441e5a79bb2e5745dc637a649c16ae59c0343793eef33",
+      "bytes": 371506
+    },
+    "site_stats.json": {
+      "sha256": "45ccb4737479c9363d0a44cbc2e110b0c00d01243e5d345f168a58c35f140ee0",
+      "bytes": 351
+    },
+    "tools.json": {
+      "sha256": "cc9346746dc6776cfbf94f4c1ed12c66ad5ff7163e41e808024b87cb7ba45a56",
+      "bytes": 34261
+    }
+  }
+}
