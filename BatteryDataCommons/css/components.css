@@ -685,7 +685,45 @@ body.modal-open {
     color: var(--color-text-tertiary);
 }
 
-@media (max-width: 640px) {
+.footer-bottom > p {
+    margin: 0;
+}
+
+.footer-policies {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.125rem;
+}
+
+.footer-policies a,
+.policy-date {
+    color: #636b77;
+    font-size: 0.8125rem;
+    font-weight: 400;
+}
+
+[data-theme="dark"] .footer-policies a,
+[data-theme="dark"] .policy-date {
+    color: #a1a8b3;
+}
+
+.footer-policies a {
+    padding-block: 0.375rem;
+    text-decoration: none;
+}
+
+.footer-policies a:is(:hover, :focus-visible) {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.about-content code {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 960px) {
     .footer-bottom {
         flex-direction: column;
         gap: var(--space-4);
