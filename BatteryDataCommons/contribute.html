@@ -98,17 +98,13 @@
                 <div class="about-content">
                     <h1>Submit a Registry Entry</h1>
                     <p class="text-xl" style="color: var(--color-text-secondary);">
-                        Help expand the registry by proposing new entries or suggesting corrections to existing
-                        records.
-                    </p>
+                        Propose a battery dataset or software tool, or suggest a correction to an existing record.</p>
 
                     <div class="card mt-8"
                         style="background: var(--color-accent-wash); border-color: var(--color-accent-primary);">
                         <h3 style="margin-bottom: var(--space-2);">📋 Before You Submit</h3>
                         <p style="margin-bottom: 0;">
-                            All submissions undergo community review. Please ensure your proposed registry entry meets
-                            the inclusion criteria before submitting.
-                        </p>
+                            You’ll need a GitHub account to submit a proposal. Follow your issue for questions from the curators.</p>
                     </div>
 
                     <h2>Submission Process</h2>
@@ -117,72 +113,68 @@
                         <div class="contribute-step">
                             <div class="contribute-step-content">
                                 <h3>Check Existing Records</h3>
-                                <p>Search the <a href="find-data.html">catalogue</a> to verify the registry entry is
-                                    not already included. If it exists but has errors, use the <strong>Suggest a
-                                        correction</strong> action on that entry page.</p>
+                                <p>Search <a href="find-data.html">datasets</a> or <a href="tools.html">software tools</a> first.
+                                    If the record already exists, <a href="https://github.com/BatteryCommons/BatteryCommons.github.io/issues/new?template=registry_entry_correction.yml">suggest a correction</a>.</p>
                             </div>
                         </div>
 
                         <div class="contribute-step">
                             <div class="contribute-step-content">
                                 <h3>Verify Inclusion Criteria</h3>
-                                <p>Ensure the source data meets all requirements: publicly accessible, contains battery
-                                    measurements, has clear access conditions, and is deposited in a reputable
-                                    repository.</p>
+                                <p>Check the <a href="#criteria">inclusion criteria</a> for your dataset or tool.</p>
                             </div>
                         </div>
 
                         <div class="contribute-step">
                             <div class="contribute-step-content">
                                 <h3>Gather Required Information</h3>
-                                <p>Collect: registry entry title, repository URL, DOI (if available), category,
-                                    chemistry, data level, format, temperature range, license, and any associated
-                                    publications.</p>
+                                <p>Gather the title, repository link, licence and any related publications.
+                                    Include a DOI if available.</p>
                             </div>
                         </div>
 
                         <div class="contribute-step">
                             <div class="contribute-step-content">
                                 <h3>Submit via GitHub</h3>
-                                <p>Open an issue using the submission template. Provide all required fields and any
-                                    additional context that would help reviewers. If your submission is accepted and
-                                    you opt in, we may acknowledge you on the <a href="members.html">Contributors</a>
-                                    page.</p>
-                                <a href="https://github.com/BatteryCommons/BatteryCommons.github.io/issues/new?template=dataset_submission.yml"
-                                    target="_blank" rel="noopener" class="btn btn-sm submission-form-link">
-                                    Open Submission Form <span class="icon-mask icon-arrow action-arrow" aria-hidden="true"></span>
-                                </a>
+                                <p>Choose a form and submit it as a GitHub issue. If your proposal is accepted,
+                                    you can opt in to be listed on the <a href="members.html">Contributors</a> page.</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <a href="https://github.com/BatteryCommons/BatteryCommons.github.io/issues/new?template=dataset_submission.yml"
+                                        target="_blank" rel="noopener" class="btn btn-sm submission-form-link">
+                                        Submit a Dataset <span class="icon-mask icon-arrow action-arrow" aria-hidden="true"></span>
+                                    </a>
+                                    <a href="https://github.com/BatteryCommons/BatteryCommons.github.io/issues/new?template=tool_submission.yml"
+                                        target="_blank" rel="noopener" class="btn btn-sm submission-form-link">
+                                        Submit a Software Tool <span class="icon-mask icon-arrow action-arrow" aria-hidden="true"></span>
+                                    </a>
+                                </div>
                             </div>
                         </div>
 
                         <div class="contribute-step">
                             <div class="contribute-step-content">
-                                <h3>Await Review</h3>
-                                <p>Submissions are reviewed by community curators. The source record is verified, and
-                                    clarifications may be requested. Approved entries are added in the next catalogue
-                                    release.</p>
+                                <h3>Review and Publication</h3>
+                                <p>Community curators check for duplicates and verify the details against the original
+                                    source. They may ask questions in the GitHub issue. Approved entries receive a
+                                    unique BDC identifier and appear in the next registry release.</p>
                             </div>
                         </div>
                     </div>
 
-                    <h2>Inclusion Criteria</h2>
-                    <p>To be included in the Battery Data Commons, registry entries must:</p>
-                    <ul>
-                        <li><strong>Be publicly accessible</strong> — Available via a persistent URL or DOI</li>
-                        <li><strong>Contain battery measurements</strong> — Actual experimental or operational data, not
-                            simulations without validation</li>
-                        <li><strong>Have clear access conditions</strong> — License or terms of use must be stated</li>
-                        <li><strong>Be deposited in a reputable repository</strong> — Zenodo, Figshare, institutional
-                            archives, etc.</li>
-                        <li><strong>Include sufficient context</strong> — Chemistry, format, and experimental conditions
-                            should be documented</li>
-                    </ul>
+                    <h2 id="criteria">Inclusion Criteria</h2>
+                    <h3>Datasets</h3>
+                    <p>Share experimental or operational battery measurements from a trusted public repository.
+                        Provide a persistent link or DOI, access terms, cell chemistry, file formats and test conditions.</p>
+
+                    <h3>Software Tools</h3>
+                    <p>Share a battery research tool with a public repository and an open licence.
+                        Describe what it does and which data formats it supports, where applicable.</p>
 
                     <h2>Types of Contributions</h2>
                     <div class="grid grid-2 mt-6">
                         <div class="card">
                             <h3 class="card-title">🆕 New Registry Entry</h3>
-                            <p>Propose a battery data record not currently in the catalogue.</p>
+                            <p>Propose a new battery dataset or software tool.</p>
                         </div>
                         <div class="card">
                             <h3 class="card-title">✏️ Correction</h3>
@@ -202,7 +194,6 @@
                     <p>
                         Submissions are typically reviewed within <strong>2–4 weeks</strong>. Complex cases or source
                         records requiring additional verification may take longer.
-                        Approved records are batched into periodic releases rather than published individually.
                     </p>
 
                     <h2>Questions?</h2>
