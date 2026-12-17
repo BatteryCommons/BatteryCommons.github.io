@@ -1,0 +1,160 @@
+name: "Tool Entry Submission"
+description: Submit a new battery tool entry to be included in Battery Data Commons
+title: "[Tool Entry] "
+labels: ["tool-submission", "needs-review"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Tool Entry Submission Form
+        Thank you for submitting a tool entry.
+        Battery Data Commons aims to present only the open-licence tools.
+        Please fill in all metadata entries below. If a metadata is not available, indicate Not reported.
+        Community curators will review your submission and get back to you.
+
+  - type: input
+    id: title
+    attributes:
+      label: Tool name
+      description: The name that should appear in the registry
+      placeholder: e.g., "DATTES"
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: Registry Entry URL
+      description: Direct link to the tool repository (Github, Gitlab...)
+      placeholder: https://gitlab.com/dattes/dattes
+    validations:
+      required: true
+
+  - type: input
+    id: publication
+    attributes:
+      label: Related Publication
+      description: DOI or URL of the associated publication (if any)
+      placeholder: https://doi.org/10.1016/j.softx.2023.101584
+
+  - type: input
+    id: license
+    attributes:
+      label: License
+      description: License of the source data
+      placeholder: https://creativecommons.org/licenses/by/4.0/
+    validations:
+      required: true
+
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Tool type
+      options:
+        - Data processing
+        - Data analysis
+        - Physics Modelling
+        - Experiment Modelling
+        - Prediction        
+        - Simulation
+        - Not reported
+    validations:
+      required: true
+
+  - type: dropdown
+    id: cyclers_capabilities
+    attributes:
+      label: Cyclers data format covered for data processing
+      options:
+        - Arbin
+        - BaSyTec
+        - Biologic
+        - Bitrode
+        - Cadex
+        - Chroma
+        - Delta Electronika
+        - Digatron
+        - Elektro-Automatik 
+        - Eltra       
+        - Gamry
+        - Hioki
+        - IVUM
+        - Keithley
+        - Keysight Scienlab      
+        - Landt
+        - Lanhe
+        - Maccor
+        - National Instruments       
+        - Nebula
+        - Neware
+        - Novonix
+        - PEC
+        - Repower        
+        - Scienlab
+        - Texas Instrument
+        - Zketech
+        - Made by the laboratory
+        - Other
+        - Not reported
+    validations:
+      required: true
+
+  - type: dropdown
+    id: analysis_capabilities
+    attributes:
+      label: Features analysis covered by the tool
+      options:
+        - Capacity
+        - Resistance from DC pulses
+        - Impedance from EIS
+        - Incremental Capacity Analysis
+        - Differential Voltage Analysis
+        - Others
+        - Not reported
+    validations:
+      required: true
+
+
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Brief description of the registry entry and its significance
+      placeholder: "This tool can ..."
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Information
+      description: Any other relevant information
+
+  - type: markdown
+    attributes:
+      value: |
+        ## Contributors Page (Optional)
+        If this registry entry is accepted and you would like to be acknowledged on the Contributors page, add your display details below.
+
+  - type: input
+    id: contributor_name
+    attributes:
+      label: Contributor Name
+      description: Name to display on the Contributors page
+      placeholder: Jane Doe
+
+  - type: input
+    id: contributor_institution
+    attributes:
+      label: Contributor Institution
+      description: Institution to display on the Contributors page
+      placeholder: University of Example
+
+  - type: checkboxes
+    id: contributor_listing
+    attributes:
+      label: Contributors Page Consent
+      options:
+        - label: If this submission is accepted, you may list me on the Contributors page.
